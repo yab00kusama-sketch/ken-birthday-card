@@ -33,7 +33,7 @@ st.markdown(
 )
 
 # Başlığımızı ekrana basalım
-st.markdown("<div class='ana-baslik'>This for you!(o・ω・o) ✨</div>", unsafe_allow_html=True)
+st.markdown("<div class='ana-baslik'>This for you! <br> (o・ω・o) ✨</div>", unsafe_allow_html=True)
 
 st.write("\n" * 2)
 
