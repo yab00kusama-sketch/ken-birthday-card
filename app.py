@@ -40,8 +40,15 @@ st.write("\n" * 2)
 # Kullanıcıyı etkileşime sokacak harika bir buton tasarlayalım
 st.write("### 💌 ボタンを押してください!")
 
-if st.button("✉️ 手紙を開けて", use_container_width=True):
-    # Sayfaya rengarenk konfetiler fırlatalım (Bunun açılmama şansı yok!)
+if st.button("✉️ Mektubunu aç", use_container_width=True):
+    # --- YEREL MP3 DOSYASINDAN MÜZİK ÇALMA ---
+    audio_file = open('andriig-happy-birthday-471211.mp3', 'rb')
+    audio_bytes = audio_file.read()
+
+    # Butona basıldığı an müzik otomatik olarak çalmaya başlayacak
+    st.audio(audio_bytes, format='audio/mp3', autoplay=True)
+    # ----------------------------------------
+    
     st.balloons()
 
     time.sleep(0.5)
